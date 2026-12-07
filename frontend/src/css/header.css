@@ -1,0 +1,50 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--bar-bg);
+  color: var(--bar-text);
+  border-bottom: 1px solid var(--bar-line);
+}
+
+.header a:focus-visible,
+.header button:focus-visible {
+  outline-color: var(--bar-accent);
+}
+
+.header__barra,
+.header__nav,
+.header__lista {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  min-height: 4.25rem;
+}
+
+.header__marca {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  color: var(--bar-strong);
+  text-decoration: none;
+}
+
+.header__boton {
+  padding: 0.5rem 1rem;
+  border: 1.5px solid var(--bar-text);
+  border-radius: 999px;
+  background: transparent;
+  font: inherit;
+  font-weight: 600;
+  color: var(--bar-strong);
+  cursor: pointer;
+}
+
+.header__boton:hover {
+  border-color: var(--bar-accent);
+  background: rgba(255, 255, 255, 0.1);
+}

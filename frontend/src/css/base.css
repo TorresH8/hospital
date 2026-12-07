@@ -1,0 +1,298 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,wght@0,400..700;1,400..700&display=swap');
+:root{
+  /* Paleta */
+  --negro: #000000;
+  --azul: #14213d;
+  --naranja: #fca311;
+  --gris: #e5e5e5;
+  --blanco: #ffffff;
+  --azul-claro: #24395f;
+  --naranja-oscuro: #e8920a;
+  --error: #b3261e;
+  --error-fondo: #fbe9e6;
+
+  --paper: var(--blanco);
+  --surface: var(--blanco);
+  --ink: var(--azul);
+  --ink-soft: #4a5470;
+  --line: rgba(20, 33, 61, 0.15);
+  --bar-bg: var(--negro);
+  --bar-line: rgba(255, 255, 255, 0.16);
+  --bar-text: var(--gris);
+  --bar-strong: var(--blanco);
+  --bar-link: var(--blanco);
+  --bar-accent: var(--naranja);
+
+  --teal-950: var(--azul);
+  --teal-900: var(--azul);
+  --teal-700: var(--azul-claro);
+  --teal-300: var(--naranja);
+  --teal-100: var(--gris);
+  --coral: var(--naranja);
+  --coral-dark: var(--naranja-oscuro);
+
+  --space-4: 1rem;
+  color-scheme: light;
+
+  --radius: 10px;
+  --maxw: 70rem;
+  --gutter: clamp(1rem, 4vw, 2rem);
+
+  --font-display: 'Google Sans', system-ui, sans-serif;
+  --font-body: 'Google Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body{
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+#root{
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 var(--space-4);
+  line-height: 1.2;
+  color: var(--azul);
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -1.68px;
+  margin: 32px 0;
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+    }
+  }
+  h2 {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+}
+p {
+  margin: 0;
+}
+
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+dl,
+dd {
+  margin: 0;
+}
+
+a {
+  color: var(--azul);
+  text-decoration-color: var(--naranja);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+a:where(:hover) {
+  color: var(--azul-claro);
+}
+
+[id] {
+  scroll-margin-top: 5.5rem;
+}
+
+:focus-visible {
+  outline: 3px solid var(--azul);
+  outline-offset: 3px;
+}
+
+.hero :focus-visible,
+.page-head :focus-visible {
+  outline-color: var(--naranja);
+}
+
+.container {
+  width: min(100% - 2 * var(--gutter), var(--maxw));
+  margin-inline: auto;
+}
+
+.seccion {
+  padding-block: clamp(3rem, 7vw, 5.5rem);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 100;
+  padding: 0.6rem 1rem;
+  background: var(--azul);
+  color: var(--blanco);
+  border-radius: var(--radius);
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.8rem 1.4rem;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.btn--solid {
+  background: var(--naranja);
+  color: var(--azul);
+}
+
+.btn--solid:hover {
+  background: var(--naranja-oscuro);
+  color: var(--azul);
+}
+
+.btn--teal {
+  background: var(--azul);
+  color: var(--blanco);
+}
+
+.btn--teal:hover {
+  background: var(--negro);
+  color: var(--blanco);
+}
+
+.btn--outline {
+  border-color: currentColor;
+  background: transparent;
+}
+
+.btn--outline-claro {
+  color: var(--blanco);
+}
+
+.btn--outline-claro:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--blanco);
+}
+
+.btn--outline-oscuro {
+  color: var(--azul);
+}
+
+.btn--outline-oscuro:hover {
+  background: rgba(20, 33, 61, 0.08);
+  color: var(--azul);
+}
+
+.btn:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.estado {
+  max-width: 40rem;
+  margin: 1rem 0;
+  padding: 1rem 1.25rem;
+  border-left: 3px solid var(--azul);
+  background: var(--gris);
+}
+
+.estado p {
+  margin: 0 0 0.75rem;
+}
+
+.estado > p:only-child {
+  margin: 0;
+}
+
+.estado--error {
+  border-left-color: var(--error);
+  background: var(--error-fondo);
+}
+
+
+.page-head {
+  padding-block: clamp(2.5rem, 6vw, 4.5rem);
+  background: var(--azul);
+  color: var(--gris);
+}
+
+.page-head h1 {
+  margin-bottom: 0.35em;
+  font-size: clamp(2.1rem, 5vw, 3.4rem);
+  color: var(--blanco);
+}
+
+.page-head p {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Estilos para la ventana de contacto */
+input[type='text'],
+input[type='email'],
+input[type='tel'],
+select,
+textarea {
+  width: min(100%, 32rem);
+  padding: 0.6rem 0.8rem;
+  border: 1.5px solid var(--azul);
+  border-radius: var(--radius);
+  background: var(--blanco);
+  font: inherit;
+  color: var(--azul);
+}
+
+input[aria-invalid='true'],
+select[aria-invalid='true'],
+textarea[aria-invalid='true'] {
+  border-color: var(--error);
+}

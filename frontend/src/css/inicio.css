@@ -1,0 +1,150 @@
+.hero {
+  padding-top: clamp(3rem, 8vw, 6rem);
+  background: var(--azul);
+  color: var(--gris);
+  overflow: hidden;
+}
+.hero__rejilla {
+  display: grid;
+  gap: 2.5rem;
+}
+
+.hero h1 {
+  max-width: 15ch;
+  color: var(--blanco);
+}
+
+.hero__lead {
+  max-width: 34rem;
+  font-size: 1.2rem;
+}
+
+.hero__acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+}
+
+.hero__horarios {
+  align-self: end;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-top: 3px solid var(--naranja);
+  border-radius: var(--radius);
+}
+
+.hero__horarios-titulo {
+  margin-bottom: 0.75rem;
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--blanco);
+}
+
+.hero__horario {
+  padding-block: 0.6rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.hero__horario dt {
+  font-weight: 600;
+  color: var(--blanco);
+}
+
+.hero__horario dd {
+  font-size: 0.975rem;
+}
+
+.pulso {
+  display: block;
+  width: 100%;
+  height: clamp(90px, 12vw, 130px);
+  margin-top: clamp(2rem, 5vw, 3.5rem);
+}
+
+.pulso path {
+  fill: none;
+  stroke: var(--naranja);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+}
+
+.bienvenida__rejilla {
+  display: grid;
+  gap: 2.5rem;
+}
+
+.bienvenida__lista li {
+  border-top: 1px solid var(--line);
+}
+
+.bienvenida__lista li:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.bienvenida__lista a {
+  display: block;
+  padding: 1rem 0.5rem;
+  color: var(--ink);
+  text-decoration: none;
+  transition: background-color 0.15s, box-shadow 0.15s;
+}
+
+.bienvenida__lista a:hover {
+  background: var(--gris);
+  box-shadow: inset 4px 0 0 var(--naranja);
+}
+
+.bienvenida__lista strong {
+  display: block;
+  color: var(--azul);
+}
+
+.bienvenida__lista span {
+  color: var(--ink-soft);
+  font-size: 0.975rem;
+}
+
+.mision {
+  background: var(--gris);
+}
+
+.mision__rejilla {
+  display: grid;
+  gap: 2rem;
+}
+
+.mision__rejilla p {
+  font-size: 1.2rem;
+  line-height: 1.55;
+}
+
+.mision__valores {
+  max-width: none;
+  margin: 2rem 0 0;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+  color: var(--ink-soft);
+}
+
+.aseguradoras__lista {
+  display: grid;
+  gap: 0 2rem;
+  margin: 1.5rem 0;
+}
+
+.aseguradoras__lista li {
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--line);
+  font-weight: 600;
+  color: var(--azul);
+}
+
+.aseguradoras__nota {
+  color: var(--ink-soft);
+  font-weight: 400;
+}

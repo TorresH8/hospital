@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sistema>
+
+  <informacion>
+    <nombre>Sitio web del Hospital Especializado de Guanajuato</nombre>
+    <version>1.0</version>
+    <descripcion>Directorio médico, servicios, contacto y área de administración.</descripcion>
+    <idioma>es-MX</idioma>
+  </informacion>
+
+  <hospital>
+    <nombre>Hospital Especializado de Guanajuato</nombre>
+    <direccion>Carretera Puentecillas 100</direccion>
+    <telefono>473 172 67676</telefono>
+    <urgencias>473 100 3030</urgencias>
+    <correo>contacto@hosgto.mx</correo>
+    <aseguradoras>
+      <aseguradora>GNP Seguros</aseguradora>
+      <aseguradora>IMSS</aseguradora>
+      <aseguradora>ISTE</aseguradora>
+    </aseguradoras>
+  </hospital>
+
+  <tecnologia>
+    <frontend>
+      <framework>React </framework>
+      <url>https://untrue-caddie-untouched.ngrok-free.dev/</url>
+    </frontend>
+    <baseDeDatos>
+      <motor>MariaDB</motor>
+      <host>localhost</host>
+      <puerto>3306</puerto>
+      <nombre>hospital</nombre>
+    </baseDeDatos>
+  </tecnologia>
+
+  <paginas>
+    <pagina ruta="/" acceso="publico">Inicio</pagina>
+    <pagina ruta="/directorio" acceso="publico">Directorio médico</pagina>
+    <pagina ruta="/servicios" acceso="publico">Servicios y especialidades</pagina>
+    <pagina ruta="/contacto" acceso="publico">Contacto</pagina>
+    <pagina ruta="/admin" acceso="restringido">Administración</pagina>
+  </paginas>
+
+  <administracion>
+    <acceso>Un solo administrador (usuario y contraseña en el archivo .env)</acceso>
+    <duracionSesionHoras>2</duracionSesionHoras>
+    <apartados>
+      <apartado acciones="registrar, editar, eliminar">Doctores</apartado>
+      <apartado acciones="registrar, editar, eliminar">Especialidades</apartado>
+      <apartado acciones="registrar, editar, eliminar">Servicios</apartado>
+      <apartado acciones="editar, eliminar">Solicitudes de contacto</apartado>
+    </apartados>
+  </administracion>
+
+</sistema>
